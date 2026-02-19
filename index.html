@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №3</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #4e73df;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        details {
+            background: #f8f9fc;
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        details:hover {
+            background: #e2e6f5;
+        }
+
+        summary {
+            font-weight: bold;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::after {
+            content: "▼";
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(180deg);
+        }
+
+        .answer {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #ccc;
+            font-weight: normal;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        @media(max-width:600px) {
+            body {
+                padding: 10px;
+            }
+
+            .card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Практична робота №3</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>📘 Конспект</h2>
+
+            <p><b>База даних (список)</b> в Excel — це таблиця, яка організована за певними правилами:</p>
+            <ul>
+                <li>Перший рядок містить назви полів (стовпців).</li>
+                <li>Кожен рядок — це окремий запис.</li>
+                <li>Кожен стовпець — це поле.</li>
+                <li>Дані в одному стовпці повинні бути одного типу.</li>
+            </ul>
+
+            <p><b>Сортування</b> — це впорядкування записів за певним полем:
+                за алфавітом, за числовим значенням або датою.
+                Можна сортувати за зростанням або спаданням.
+                Можливе багаторівневе сортування (до трьох ключів).</p>
+
+            <p><b>Фільтрація</b> — це відбір лише тих записів, які відповідають заданим умовам.
+                Інші записи тимчасово приховуються.</p>
+
+            <p><b>Автофільтр</b> дозволяє:
+                переглядати унікальні значення;
+                задавати числові або текстові умови;
+                відображати записи в заданому інтервалі.</p>
+
+            <p><b>Функції для роботи з базою даних:</b></p>
+            <ul>
+                <li>СЧЕТЕСЛИ — підраховує кількість значень за умовою;</li>
+                <li>СУММЕСЛИ — підсумовує значення за умовою;</li>
+                <li>ДСРЗНАЧ — знаходить середнє значення за критерієм.</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+            <h2>📝 Питання та відповіді</h2>
+
+            <details>
+                <summary>1. Чим сортування відрізняється від фільтрації?</summary>
+                <div class="answer">
+                    Сортування змінює порядок усіх записів у таблиці.
+                    Фільтрація приховує записи, які не відповідають умові.
+                </div>
+            </details>
+
+            <details>
+                <summary>2. Скільки записів у таблиці?</summary>
+                <div class="answer">
+                    У таблиці 10 записів (10 марок техніки).
+                </div>
+            </details>
+
+            <details>
+                <summary>3. Якщо сортувати за спаданням по полю Gmax, який запис буде першим?</summary>
+                <div class="answer">
+                    Найбільше значення Gmax = 25,2.
+                    Першим буде 3ТЭ10М.
+                </div>
+            </details>
+
+            <details>
+                <summary>4. Якщо відфільтрувати Gmax > 15, які марки будуть?</summary>
+                <div class="answer">
+                    2ТЭ10 (16,8)
+                    3ТЭ10М (25,2)
+                    2ТЭ116 (15,7)
+                </div>
+            </details>
+
+            <details>
+                <summary>5. Що таке список та поле?</summary>
+                <div class="answer">
+                    Список — це таблиця з організованими даними.
+                    Поле — це стовпець таблиці, який містить однотипні дані.
+                </div>
+            </details>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © Практична робота з інформатики
+    </div>
+
+</body>
+
+</html>
