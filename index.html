@@ -4,107 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Практична робота №3</title>
+    <title>Тема 2. Види підприємництва</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', sans-serif;
-        }
-
         body {
-            background: linear-gradient(135deg, #4e73df, #1cc88a);
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: auto;
-        }
-
-        h1 {
-            text-align: center;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
             color: white;
-            margin-bottom: 20px;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
         }
 
-        .card {
-            background: white;
-            padding: 20px;
-            border-radius: 15px;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-            margin-bottom: 20px;
+        header {
+            text-align: center;
+            padding: 30px 15px;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.08);
+            margin: 20px;
+            padding: 25px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
         }
 
         h2 {
-            color: #4e73df;
-            margin-bottom: 10px;
+            text-align: center;
+            margin-top: 0;
         }
 
-        p {
-            margin-bottom: 10px;
-            line-height: 1.6;
+        h3 {
+            margin-top: 25px;
+            color: #4dd0e1;
         }
 
         ul {
-            margin-left: 20px;
-            margin-bottom: 10px;
+            line-height: 1.6;
         }
 
-        details {
-            background: #f8f9fc;
-            padding: 12px;
-            border-radius: 10px;
-            margin-bottom: 10px;
-            cursor: pointer;
-            transition: 0.3s;
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
         }
 
-        details:hover {
-            background: #e2e6f5;
+        td,
+        th {
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 8px;
         }
 
-        summary {
+        th {
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .correct {
+            color: #2ecc71;
             font-weight: bold;
-            list-style: none;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
         }
 
-        summary::after {
-            content: "▼";
+        .explain {
+            margin-top: 8px;
+            color: #dddddd;
             font-size: 14px;
-            transition: 0.3s;
         }
 
-        details[open] summary::after {
-            transform: rotate(180deg);
+        .chart-container {
+            max-width: 260px;
+            margin: auto;
         }
 
-        .answer {
-            margin-top: 10px;
-            padding-top: 10px;
-            border-top: 1px solid #ccc;
-            font-weight: normal;
-        }
-
-        .footer {
+        footer {
             text-align: center;
-            color: white;
-            margin-top: 20px;
-            font-size: 14px;
+            padding: 40px 10px;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
         }
 
         @media(max-width:600px) {
-            body {
-                padding: 10px;
-            }
-
-            .card {
-                padding: 15px;
+            .section {
+                margin: 12px;
+                padding: 18px
             }
         }
     </style>
@@ -112,93 +97,137 @@
 
 <body>
 
-    <h1>Практична робота №3</h1>
+    <header>📚 Тема 2. Види підприємництва</header>
 
-    <div class="container">
+    <div class="section">
+        <h2>📖конспект</h2>
 
-        <div class="card">
-            <h2>📘 Конспект</h2>
+        <p><b>Підприємництво</b> — це самостійна, ініціативна діяльність суб’єктів господарювання, яка здійснюється на
+            власний ризик з метою отримання прибутку та задоволення суспільних потреб.</p>
 
-            <p><b>База даних (список)</b> в Excel — це таблиця, яка організована за певними правилами:</p>
-            <ul>
-                <li>Перший рядок містить назви полів (стовпців).</li>
-                <li>Кожен рядок — це окремий запис.</li>
-                <li>Кожен стовпець — це поле.</li>
-                <li>Дані в одному стовпці повинні бути одного типу.</li>
-            </ul>
+        <h3>1. Типологія підприємництва</h3>
+        <ul>
+            <li><b>Виробниче</b> — створення товарів та послуг.</li>
+            <li><b>Комерційне</b> — купівля та продаж товарів.</li>
+            <li><b>Посередницьке</b> — поєднання інтересів виробника і споживача.</li>
+            <li><b>Фінансове</b> — операції з грошима, кредитами, цінними паперами.</li>
+            <li><b>Страхове</b> — захист майнових інтересів від ризиків.</li>
+        </ul>
 
-            <p><b>Сортування</b> — це впорядкування записів за певним полем:
-                за алфавітом, за числовим значенням або датою.
-                Можна сортувати за зростанням або спаданням.
-                Можливе багаторівневе сортування (до трьох ключів).</p>
+        <h3>2. Класифікація підприємництва</h3>
+        <table>
+            <tr>
+                <th>Ознака</th>
+                <th>Види</th>
+            </tr>
+            <tr>
+                <td>Форма власності</td>
+                <td>Приватне, державне, змішане</td>
+            </tr>
+            <tr>
+                <td>Розмір</td>
+                <td>Мікро, мале, середнє, велике</td>
+            </tr>
+            <tr>
+                <td>Сфера діяльності</td>
+                <td>Виробниче, торговельне, фінансове, страхове</td>
+            </tr>
+            <tr>
+                <td>Національна належність</td>
+                <td>Національне, іноземне, транснаціональне</td>
+            </tr>
+        </table>
 
-            <p><b>Фільтрація</b> — це відбір лише тих записів, які відповідають заданим умовам.
-                Інші записи тимчасово приховуються.</p>
+        <h3>3. Виробниче підприємництво</h3>
+        <p>Основний зміст — створення продукту, здатного задовольнити потреби споживача та принести прибуток.</p>
+        <ul>
+            <li>Традиційне</li>
+            <li>Інноваційне</li>
+            <li>Основне</li>
+            <li>Допоміжне</li>
+        </ul>
 
-            <p><b>Автофільтр</b> дозволяє:
-                переглядати унікальні значення;
-                задавати числові або текстові умови;
-                відображати записи в заданому інтервалі.</p>
+        <h3>4. Комерційне підприємництво</h3>
+        <p>Забезпечує рух товарів від виробника до споживача, формує попит, досліджує ринок.</p>
 
-            <p><b>Функції для роботи з базою даних:</b></p>
-            <ul>
-                <li>СЧЕТЕСЛИ — підраховує кількість значень за умовою;</li>
-                <li>СУММЕСЛИ — підсумовує значення за умовою;</li>
-                <li>ДСРЗНАЧ — знаходить середнє значення за критерієм.</li>
-            </ul>
+        <h3>5. Посередницька діяльність</h3>
+        <ul>
+            <li>Агент</li>
+            <li>Брокер</li>
+            <li>Дилер</li>
+            <li>Дистриб’ютор</li>
+            <li>Комісіонер</li>
+        </ul>
 
-        </div>
+        <h3>6. Фінансове підприємництво</h3>
+        <p>Суб'єкти: банки, інвестиційні фонди, фондові біржі.</p>
 
-        <div class="card">
-            <h2>📝 Питання та відповіді</h2>
-
-            <details>
-                <summary>1. Чим сортування відрізняється від фільтрації?</summary>
-                <div class="answer">
-                    Сортування змінює порядок усіх записів у таблиці.
-                    Фільтрація приховує записи, які не відповідають умові.
-                </div>
-            </details>
-
-            <details>
-                <summary>2. Скільки записів у таблиці?</summary>
-                <div class="answer">
-                    У таблиці 10 записів (10 марок техніки).
-                </div>
-            </details>
-
-            <details>
-                <summary>3. Якщо сортувати за спаданням по полю Gmax, який запис буде першим?</summary>
-                <div class="answer">
-                    Найбільше значення Gmax = 25,2.
-                    Першим буде 3ТЭ10М.
-                </div>
-            </details>
-
-            <details>
-                <summary>4. Якщо відфільтрувати Gmax > 15, які марки будуть?</summary>
-                <div class="answer">
-                    2ТЭ10 (16,8)
-                    3ТЭ10М (25,2)
-                    2ТЭ116 (15,7)
-                </div>
-            </details>
-
-            <details>
-                <summary>5. Що таке список та поле?</summary>
-                <div class="answer">
-                    Список — це таблиця з організованими даними.
-                    Поле — це стовпець таблиці, який містить однотипні дані.
-                </div>
-            </details>
-
-        </div>
+        <h3>7. Страхування</h3>
+        <ul>
+            <li>Особисте</li>
+            <li>Майнове</li>
+            <li>Страхування відповідальності</li>
+        </ul>
 
     </div>
 
-    <div class="footer">
-        © Практична робота з інформатики
+    <div class="section">
+        <h2>📝 Усі 16 тестів (правильна відповідь + пояснення)</h2>
+
+        <p><b>1.</b> <span class="correct">в)</span>
+        <div class="explain">Тому що підприємництво включає виробничу, комерційну, фінансову, страхову та інші форми.
+        </div>
+
+        <p><b>2.</b> <span class="correct">г)</span>
+        <div class="explain">Класифікація здійснюється за розміром, формою власності та сферою діяльності.</div>
+
+        <p><b>3.</b> <span class="correct">в)</span>
+        <div class="explain">Виробниче підприємництво пов’язане саме зі створенням товарів для продажу.</div>
+
+        <p><b>4.</b> <span class="correct">а)</span>
+        <div class="explain">Головний зміст — виробництво суспільно необхідних товарів і послуг.</div>
+
+        <p><b>5.</b> <span class="correct">а)</span>
+        <div class="explain">Форми: традиційна та інноваційна.</div>
+
+        <p><b>6.</b> <span class="correct">б)</span>
+        <div class="explain">Види: основне та допоміжне.</div>
+
+        <p><b>7.</b> <span class="correct">а)</span>
+        <div class="explain">Комерційне — це купівля-продаж товарів.</div>
+
+        <p><b>8.</b> <span class="correct">б)</span>
+        <div class="explain">Основні суб’єкти — торговельні підприємства.</div>
+
+        <p><b>9.</b> <span class="correct">в)</span>
+        <div class="explain">Посередник представляє інтереси виробника або споживача.</div>
+
+        <p><b>10.</b> <span class="correct">а)</span>
+        <div class="explain">Основний зміст — поєднання інтересів сторін.</div>
+
+        <p><b>11.</b> <span class="correct">б)</span>
+        <div class="explain">До посередників належать агенти, брокери, дилери.</div>
+
+        <p><b>12.</b> <span class="correct">а)</span>
+        <div class="explain">Фінансове підприємництво — це операції з грошима і цінними паперами.</div>
+
+        <p><b>13.</b> <span class="correct">б)</span>
+        <div class="explain">Суб’єкти: банки, фонди, біржі.</div>
+
+        <p><b>14.</b> <span class="correct">б)</span>
+        <div class="explain">Банки здійснюють активні, пасивні та комісійні операції.</div>
+
+        <p><b>15.</b> <span class="correct">а)</span>
+        <div class="explain">Основні форми: особисте, майнове, відповідальності.</div>
+
+        <p><b>16.</b> <span class="correct">а)</span>
+        <div class="explain">Страхування — це захист інтересів від ризиків.</div>
+
     </div>
+
+    <footer>
+        Гулаков Т. А.
+    </footer>
 
 </body>
 
